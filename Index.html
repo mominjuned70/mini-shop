@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjari Masala - Shop</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="Style.css">
+  <script src="app.js" defer></script>
+  <script src="buynow.js" defer></script>
+  <script src="reviews.js" defer></script>
+</head>
+<body>
+  <header class="container">
+    <h1 id="headline">SANJARI MASALA</h1>
+    <a href="cart.html" id="Shopping_card"><i class="fa-solid fa-cart-shopping"></i> <span id="count">0</span></a>
+  </header>
+
+  <div class="hero">
+    <img src="Vibrant Sanjari Masala Store Display.png" alt="Sanjari Masala store" class="banner">
+    <div class="hero-text">
+      <p class="tag">Purity • Taste • Trust</p>
+      <h2>Every Home's First Choice</h2>
+      <p>Free delivery on orders of ₹500 or more</p>
+      <a href="#products" class="shop-btn">Shop Now</a>
+    </div>
+  </div>
+
+  <div class="container2">
+    <input type="search" id="search_items" placeholder="Search products...">
+    <input type="submit" id="btn" value="Search">
+  </div>
+
+  <div id="products"></div>
+
+  <section class="reviews">
+    <h2>Customer Reviews</h2>
+    <form id="review-form">
+      <input type="text" id="review-name" placeholder="Your name" maxlength="40" required>
+      <select id="review-stars">
+        <option value="5">★★★★★ (5)</option>
+        <option value="4">★★★★ (4)</option>
+        <option value="3">★★★ (3)</option>
+        <option value="2">★★ (2)</option>
+        <option value="1">★ (1)</option>
+      </select>
+      <textarea id="review-text" rows="3" placeholder="Write your review" maxlength="300" required></textarea>
+      <button type="submit">Submit review</button>
+    </form>
+    <div id="review-list"></div>
+  </section>
+</body>
+</html>

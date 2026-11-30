@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="Style.css">
+  <script src="app.js" defer></script>
+  <script src="buynow.js" defer></script>
+  <script src="suggest.js" defer></script>
+  <script src="reviews.js" defer></script>
+</head>
+<body>
+  <header class="container">
+    <a href="index.html" id="headline">&larr; Shop</a>
+    <a href="cart.html" id="Shopping_card"><i class="fa-solid fa-cart-shopping"></i> <span id="count">0</span></a>
+  </header>
+
+  <div id="product-page"></div>
+
+  <section class="suggest">
+    <h2>You may also like</h2>
+    <div id="suggestions"></div>
+  </section>
+
+  <section class="reviews">
+    <h2>Customer Reviews</h2>
+    <form id="review-form">
+      <input type="text" id="review-name" placeholder="Your name" maxlength="40" required>
+      <select id="review-stars">
+        <option value="5">★★★★★ (5)</option>
+        <option value="4">★★★★ (4)</option>
+        <option value="3">★★★ (3)</option>
+        <option value="2">★★ (2)</option>
+        <option value="1">★ (1)</option>
+      </select>
+      <textarea id="review-text" rows="3" placeholder="Write your review" maxlength="300" required></textarea>
+      <button type="submit">Submit review</button>
+    </form>
+    <div id="review-list"></div>
+  </section>
+</body>
+</html>

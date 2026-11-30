@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="Style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="container">
+    <a href="index.html" id="headline">&larr; Shop</a>
+    <a href="cart.html" id="Shopping_card"><i class="fa-solid fa-cart-shopping"></i> <span id="count">0</span></a>
+  </header>
+
+  <div class="cart-page">
+    <h2>Your Cart</h2>
+    <div id="cart"></div>
+    <div id="summary"></div>
+    <button id="checkout">Checkout Preview</button>
+  </div>
+
+  <dialog id="modal">
+    <h2>Order Summary</h2>
+    <p class="demo">Demo only: no payment is taken and no order is placed.</p>
+    <div id="order"></div>
+    <button id="close">Close</button>
+  </dialog>
+</body>
+</html>
